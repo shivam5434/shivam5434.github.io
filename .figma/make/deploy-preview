@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
 set -euo pipefail
 # Build in development mode to emit sourcemaps.
-pnpm --dir make-portfolio run build --mode development
-exec figma make deploy-preview --build-dir make-portfolio/dist
+pnpm run build --mode development
+exec figma make deploy-preview --build-dir dist
