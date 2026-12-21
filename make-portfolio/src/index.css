@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+  --font-handwritten: 'Caveat', 'Segoe Print', cursive;
+  --color-canvas: #121110;
+  --color-panel: #1c1a18;
+  --color-hover: #29251b;
+  --color-line: #3a3327;
+  --color-paper: #f6f1e6;
+  --color-muted: #b9b6b1;
+  --color-ink-note: #f0cf83;
+  --color-honey: #f4d78f;
+  --color-honey-hover: #ffe5a9;
+  --ease-spring: linear(0, 0.35 14%, 0.84 32%, 1.045 51%, 1.048 63%, 1.012 82%, 1);
+  --animate-glass-in: glass-in 460ms var(--ease-spring) both;
+
+  @keyframes glass-in {
+    from { transform: translateY(-7px) scale(0.98); }
+    to { transform: translateY(0) scale(1); }
+  }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+    scroll-padding-top: 6rem;
+  }
+
+  body {
+    background: var(--color-canvas);
+    background-image: linear-gradient(90deg, #eab74815, transparent 28%, transparent 72%, #eab74815);
+    color: var(--color-paper);
+    font-family: var(--font-sans);
+  }
+
+  ::selection {
+    background: var(--color-honey);
+    color: var(--color-canvas);
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid var(--color-paper);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
