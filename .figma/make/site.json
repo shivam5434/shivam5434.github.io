@@ -1,0 +1,10 @@
+{
+  "description": "A personal portfolio showcasing work, projects, writing, and favorite reads, with an about section and links to connect.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
