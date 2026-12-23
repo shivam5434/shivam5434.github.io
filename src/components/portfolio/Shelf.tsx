@@ -1,7 +1,6 @@
 import { useId, useRef, useState, type KeyboardEvent } from 'react'
 import { shelfGroups } from '@/content/portfolio'
 import type { PortfolioActions } from '@/routing/portfolioActions'
-import { glassSurface, muted, rule } from '@/components/ui/classes'
 import BookCard from './BookCard'
 import EntryRow from './EntryRow'
 
@@ -28,8 +27,8 @@ export default function Shelf({ onOpen }: { onOpen: PortfolioActions['openEntry'
   }
 
   return (
-    <div className="space-y-4">
-      <div role="tablist" aria-label="Shelf categories" className={`${glassSurface} grid w-full max-w-xs grid-cols-2 gap-1 rounded-xl p-1`}>
+    <div className="space-y-2">
+      <div role="tablist" aria-label="Shelf categories" className="flex flex-wrap gap-x-5">
         {shelfGroups.map(({ label }, index) => (
           <button
             key={label}
@@ -42,7 +41,7 @@ export default function Shelf({ onOpen }: { onOpen: PortfolioActions['openEntry'
             tabIndex={activeTab === index ? 0 : -1}
             onClick={() => setActiveTab(index)}
             onKeyDown={event => handleTabKey(event, index)}
-            className="min-h-11 rounded-lg px-3 text-sm font-semibold text-muted transition-colors hover:bg-hover hover:text-paper aria-selected:bg-honey aria-selected:text-canvas"
+            className="min-h-11 min-w-11 rounded-sm text-left text-sm text-muted transition-colors hover:text-paper aria-selected:font-semibold aria-selected:text-honey"
           >
             {label}
           </button>
@@ -51,13 +50,13 @@ export default function Shelf({ onOpen }: { onOpen: PortfolioActions['openEntry'
       {shelfGroups.map(({ label, entries }, index) => (
         <div key={label} id={`${id}-panel-${index}`} role="tabpanel" aria-labelledby={`${id}-tab-${index}`} tabIndex={0} hidden={activeTab !== index} className="rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-paper">
           {activeTab === index && (entries.length === 0 ? (
-            <p className={`border-y ${rule} px-3.5 py-3.5 text-sm ${muted} sm:px-4`}>No {label.toLowerCase()} listed yet.</p>
+            <p className="text-sm text-muted">No {label.toLowerCase()} listed yet.</p>
           ) : label === 'Books' ? (
             <ul className="grid grid-cols-3 gap-3 sm:grid-cols-4">
               {entries.map((item, entryIndex) => <BookCard key={`${item.title}-${entryIndex}`} item={item} onOpen={onOpen} />)}
             </ul>
           ) : (
-            <ul className={`divide-y divide-line border-y ${rule}`}>
+            <ul>
               {entries.map(item => <EntryRow key={item.title} item={item} categoryOnly onOpen={onOpen} />)}
             </ul>
           ))}
