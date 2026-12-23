@@ -14,6 +14,6 @@ export default function SectionTitle({ number, label, page }: { number: string; 
   const title = pages[page].title
   return <div className="mb-5">
     <p className={`${mono} ${muted} mb-2`}>{number} / {label}</p>
-    <h2 className="text-[clamp(1.75rem,5vw,2.25rem)] leading-tight font-medium tracking-[-0.05em]">{page === 'projects' ? <SketchedUnderline>{title}</SketchedUnderline> : title}</h2>
+    <h2 className="text-[clamp(1.75rem,5vw,2.25rem)] leading-tight font-medium tracking-[-0.05em]"><SketchedUnderline>{title}</SketchedUnderline></h2>
   </div>
 }
