@@ -29,7 +29,7 @@ export default function SectionContent({ page }: { page: Page }) {
   if (page === 'shelf') return <>
   <p className={`mb-5 text-sm ${muted}`}>
     Last synced from Obsidian on{' '}
-    <time dateTime={sync.syncedAt}>
+    <time style={{ fontFamily: "Pacifico" }} dateTime={sync.syncedAt}>
       {new Date(sync.syncedAt).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Kolkata' })} IST
     </time>
   </p>
