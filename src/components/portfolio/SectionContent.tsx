@@ -5,9 +5,8 @@ import Icon from '@/components/ui/Icon'
 import { mono, muted, rule, springPress } from '@/components/ui/classes'
 import EntryRow from './EntryRow'
 import Shelf from './Shelf'
+import SocialLinks from './SocialLinks'
 import sync from '@/content/sync.json'
-
-const pill = `inline-flex min-h-11 items-center gap-2 rounded-md px-3.5 text-sm ${springPress}`
 
 export default function SectionContent({ page }: { page: Page }) {
   const { openEntry, copyEmail, copyStatus } = usePortfolioActions()
@@ -19,12 +18,13 @@ export default function SectionContent({ page }: { page: Page }) {
     <p className={`mt-1 text-sm ${muted}`}>{job.place} · {job.text}</p>
   </li>)}</ol>
   if (page === 'connect') return <>
-    <p className={`mb-5 max-w-[520px] text-base leading-relaxed ${muted}`}>If you’re working on something interesting, have a book to recommend, or just want to say hello, drop me a line.</p>
-    <div className="flex flex-wrap gap-3">
-      <a href={`mailto:${email}`} className={`${pill} bg-honey font-semibold text-canvas hover:bg-honey-hover focus-visible:outline-paper`}><Icon name="mail" /> {email}</a>
-      <button type="button" onClick={copyEmail} className={`${pill} border ${rule} hover:bg-panel`}><Icon name="copy" size={16} /> Copy email</button>
+    <p className={`mb-1 max-w-[520px] text-base leading-relaxed ${muted}`}>If you’re working on something interesting, have a book to recommend, or just want to say hello, drop me a line.</p>
+    <div className="flex flex-wrap items-center gap-x-1">
+      <a href={`mailto:${email}`} className="inline-flex min-h-11 max-w-full items-center rounded-sm text-sm font-medium break-all text-honey underline underline-offset-4 hover:text-paper">{email}</a>
+      <button type="button" onClick={copyEmail} aria-label="Copy email address" title="Copy email address" className={`inline-grid size-11 place-items-center rounded-sm text-muted hover:text-honey ${springPress}`}><Icon name="copy" size={16} /></button>
     </div>
-    <p className={`mt-3 min-h-5 text-sm ${muted}`} role="status">{copyStatus}</p>
+    <p className={`mb-1 text-sm ${muted} empty:sr-only`} role="status">{copyStatus}</p>
+    <SocialLinks />
   </>
   if (page === 'shelf') return <>
   <p className={`mb-5 text-[12px] leading-5 ${muted}`}>
