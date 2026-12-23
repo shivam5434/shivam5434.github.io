@@ -1,11 +1,3 @@
-import type { Page } from '@/routing/pages'
-
-export const marginNotes: Partial<Record<Page, string>> = {
-  projects: 'a few things I’ve made',
-  writing: 'thinking out loud',
-  shelf: 'worth a reread',
-  connect: 'say hi!',
-}
 export const bio = 'Backend Engineer, i love to study Operating System internals, Distributed systems, networking. This is where I share what I’m building, writing, and reading.'
 
 export type Entry = { title: string; meta: string; description: string; body: string }
