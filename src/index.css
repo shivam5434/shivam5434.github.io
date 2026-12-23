@@ -14,6 +14,7 @@
   --color-ink-note: #f0cf83;
   --color-honey: #f4d78f;
   --color-honey-hover: #ffe5a9;
+  --color-scroll-thumb: #a18853;
   --ease-spring: linear(0, 0.35 14%, 0.84 32%, 1.045 51%, 1.048 63%, 1.012 82%, 1);
   --animate-glass-in: glass-in 460ms var(--ease-spring) both;
 
@@ -29,6 +30,35 @@
     -moz-osx-font-smoothing: grayscale;
     scroll-behavior: smooth;
     scroll-padding-top: 6rem;
+  }
+
+  :is(html, dialog) {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-scroll-thumb) var(--color-canvas);
+  }
+
+  @supports not (scrollbar-width: thin) {
+    :is(html, dialog)::-webkit-scrollbar {
+      width: 10px;
+      height: 10px;
+    }
+
+    :is(html, dialog)::-webkit-scrollbar-track {
+      background: var(--color-canvas);
+    }
+
+    :is(html, dialog)::-webkit-scrollbar-thumb {
+      border: 2px solid var(--color-canvas);
+      border-radius: 9999px;
+      background: var(--color-scroll-thumb);
+    }
+  }
+
+  @media (forced-colors: active) {
+    :is(html, dialog) {
+      scrollbar-width: auto;
+      scrollbar-color: auto;
+    }
   }
 
   body {
