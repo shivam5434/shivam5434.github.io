@@ -1,5 +1,5 @@
 import { useId } from 'react'
-import { bio, email, experience, notes, projects, shelfGroups } from '@/content/portfolio'
+import { aboutParagraphs, email, experience, notes, projects, shelfGroups } from '@/content/portfolio'
 import type { Page } from '@/routing/pages'
 import { usePortfolioActions, type PortfolioActions } from '@/routing/portfolioActions'
 import Icon from '@/components/ui/Icon'
@@ -26,9 +26,7 @@ function Shelf({ heading: Heading, onOpen }: { heading: 'h2' | 'h3'; onOpen: Por
 export default function SectionContent({ page, shelfHeading = 'h3' }: { page: Page; shelfHeading?: 'h2' | 'h3' }) {
   const { openEntry, copyEmail, copyStatus } = usePortfolioActions()
   if (page === 'about') return <div className={`max-w-prose space-y-3 text-base leading-relaxed ${muted}`}>
-    <p>{bio}</p>
-    <p>I work at the intersection of design and code. I like understanding how a product works all the way through, from what happens when you click a button to how it feels when something goes wrong.</p>
-    <p>Away from the screen, I collect book recommendations, take long walks, and keep a notebook for ideas that don’t have a home yet.</p>
+    {aboutParagraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
   </div>
   if (page === 'work') return <ol className={`divide-y ${rule} divide-line border-y`}>{experience.map(job => <li className="py-4" key={job.role}>
     <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1"><h3 className="text-base font-medium">{job.role}</h3><span className={`${mono} ${muted}`}>{job.date}</span></div>

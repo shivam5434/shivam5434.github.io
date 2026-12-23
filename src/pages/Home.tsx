@@ -1,4 +1,4 @@
-import { bio } from '@/content/portfolio'
+import { homeBio } from '@/content/portfolio'
 import { homeSections, pages } from '@/routing/pages'
 import SectionContent from '@/components/portfolio/SectionContent'
 import SectionTitle, { SketchedUnderline } from '@/components/portfolio/SectionHeading'
@@ -19,7 +19,7 @@ export default function Home() {
           </svg>
         </div>
       </div>
-      <p className={`max-w-prose text-base leading-relaxed sm:pt-1 ${muted}`}>{bio}</p>
+      <p className={`max-w-prose text-base leading-relaxed sm:pt-1 ${muted}`}>{homeBio}</p>
     </section>
     {homeSections.map((page, index) => <section key={page} id={page} className={page === 'connect' ? 'py-12 sm:py-16' : section}>
       <SectionTitle number={String(index + 1).padStart(2, '0')} label={page === 'shelf' ? 'Shelf / My reads' : pages[page].label} page={page} />

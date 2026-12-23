@@ -1,4 +1,9 @@
-export const bio = 'Backend Engineer, i love to study Operating System internals, Distributed systems, networking. This is where I share what I’m building, writing, and reading.'
+export const homeBio = 'Backend Engineer, i love to study Operating System internals, Distributed systems, networking. This is where I share what I’m building, writing, and reading.'
+
+export const aboutParagraphs = [
+  'I work at the intersection of design and code. I like understanding how a product works all the way through, from what happens when you click a button to how it feels when something goes wrong.',
+  'Away from the screen, I collect book recommendations, take long walks, and keep a notebook for ideas that don’t have a home yet.',
+]
 
 export type Entry = { title: string; meta: string; description: string; body: string }
 
