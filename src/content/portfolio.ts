@@ -37,4 +37,4 @@ export const experience = [
   { role: 'Product engineer', place: 'Studio North', date: '2020 — 2023', text: 'Worked with a small product team on design systems, interfaces, and internal tools.' },
 ]
 
-export const email = 'hello@example.com'
+export const email = 'amshivam9812@gmail.com'
