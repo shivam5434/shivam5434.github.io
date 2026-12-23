@@ -27,7 +27,7 @@ export default function SectionContent({ page }: { page: Page }) {
     <p className={`mt-3 min-h-5 text-sm ${muted}`} role="status">{copyStatus}</p>
   </>
   if (page === 'shelf') return <>
-  <p className={`mb-5 text-sm ${muted}`}>
+  <p className={`mb-5 text-[12px] leading-5 ${muted}`}>
     Last synced from Obsidian on{' '}
     <time style={{ fontFamily: "Pacifico" }} dateTime={sync.syncedAt}>
       {new Date(sync.syncedAt).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Kolkata' })} IST
