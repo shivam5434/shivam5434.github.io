@@ -18,7 +18,7 @@ const marginNotes: Partial<Record<Page, string>> = {
   shelf: 'worth a reread',
   connect: 'say hi!',
 }
-const bio = 'I’m a designer and developer who likes making useful things and getting the details right. This is where I share what I’m building, writing, and reading.'
+const bio = 'Backend Engineer, i love to study Operating System internals, Distributed systems, networking. This is where I share what I’m building, writing, and reading.'
 
 type Entry = { title: string; meta: string; description: string; body: string }
 type PortfolioActions = {
