@@ -2,7 +2,7 @@ import { useLayoutEffect, useRef, useState, type FocusEvent, type PointerEvent }
 import { Link, useLocation } from 'react-router'
 import { navigation, pages } from '@/routing/pages'
 import Icon from '@/components/ui/Icon'
-import { muted, springPress } from '@/components/ui/classes'
+import { glassSurface, muted, springPress } from '@/components/ui/classes'
 
 export default function SiteHeader() {
   const { pathname } = useLocation()
@@ -59,8 +59,8 @@ export default function SiteHeader() {
   }
 
   return <header className="sticky top-3 z-20 sm:top-4">
-    <div ref={shell} onPointerLeave={() => setHovered('')} onPointerCancel={() => setHovered('')} className="relative flex flex-wrap items-center justify-between gap-x-2 rounded-2xl border border-white/10 bg-[#24211e]/85 bg-[linear-gradient(155deg,#ffffff0d,transparent_65%)] px-2.5 py-1 shadow-[0_6px_24px_#0004,inset_0_1px_0_#ffffff0a] backdrop-blur-xl sm:flex-nowrap sm:px-3">
-      <span ref={indicator} aria-hidden="true" className="pointer-events-none absolute top-0 left-0 h-0 w-0 rounded-full bg-honey/12 opacity-0 shadow-[inset_0_1px_0_#f4d78f26] motion-safe:[transition:transform_420ms_var(--ease-spring),width_420ms_var(--ease-spring),height_420ms_var(--ease-spring),opacity_140ms_ease]" />
+    <div ref={shell} onPointerLeave={() => setHovered('')} onPointerCancel={() => setHovered('')} className={`${glassSurface} relative flex flex-wrap items-center justify-between gap-x-2 rounded-2xl px-2.5 py-1 backdrop-blur-xl backdrop-saturate-150 sm:flex-nowrap sm:px-3`}>
+      <span ref={indicator} aria-hidden="true" className="pointer-events-none absolute top-0 left-0 h-0 w-0 rounded-full border border-honey/20 bg-honey/12 bg-[linear-gradient(180deg,#f4d78f20,transparent)] opacity-0 shadow-[inset_0_1px_0_#f4d78f30,0_2px_8px_#0004] motion-safe:[transition:transform_420ms_var(--ease-spring),width_420ms_var(--ease-spring),height_420ms_var(--ease-spring),opacity_140ms_ease]" />
       <Link to="/" {...linkEvents('/')} aria-current={pathname === '/' ? 'page' : undefined} className={`relative z-10 hidden min-h-11 shrink-0 items-center rounded-full px-2 text-sm font-semibold sm:inline-flex ${springPress}`}>
         Shivam Kumar
       </Link>

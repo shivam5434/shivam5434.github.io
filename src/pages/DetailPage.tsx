@@ -11,7 +11,7 @@ export default function DetailPage({ page }: { page?: Page }) {
     <Link to="/" className={`mb-5 inline-flex min-h-11 items-center gap-2 rounded-sm text-sm ${muted} hover:text-paper`}>
       <span aria-hidden="true">←</span> Back to home
     </Link>
-    <div className="mb-6 flex flex-wrap items-center gap-x-4 gap-y-2">
+    <div className="mb-6 flex flex-col items-start gap-x-4 gap-y-1.5 sm:flex-row sm:flex-wrap sm:items-center sm:gap-y-2">
       <h1 id="page-title" className="text-[clamp(1.75rem,6vw,2.5rem)] leading-tight font-medium tracking-[-0.05em]">{page === 'projects' ? <SketchedUnderline>{pages[page].title}</SketchedUnderline> : page ? pages[page].title : 'Page not found'}</h1>
       {note && <MarginNote>{note}</MarginNote>}
     </div>

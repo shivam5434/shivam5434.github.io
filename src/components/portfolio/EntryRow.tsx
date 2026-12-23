@@ -1,10 +1,10 @@
 import type { Entry } from '@/content/portfolio'
 import type { PortfolioActions } from '@/routing/portfolioActions'
 import Icon from '@/components/ui/Icon'
-import { mono, muted, rule } from '@/components/ui/classes'
+import { glassSurface, mono, muted } from '@/components/ui/classes'
 
 export default function EntryRow({ item, index, categoryOnly = false, onOpen }: { item: Entry; index?: number; categoryOnly?: boolean; onOpen: PortfolioActions['openEntry'] }) {
-  return <li className={index === undefined ? '' : `overflow-hidden rounded-lg border ${rule} bg-panel`}>
+  return <li className={index === undefined ? '' : `${glassSurface} overflow-hidden rounded-lg`}>
     <button type="button" onClick={event => onOpen(item, event.currentTarget)} className="group flex min-h-11 w-full items-center gap-3 rounded-[inherit] px-3.5 py-3.5 text-left transition-colors hover:bg-hover focus-visible:-outline-offset-2 sm:gap-4 sm:px-4">
       {index !== undefined && <span aria-hidden="true" className={`${mono} ${muted} self-start pt-1.5`}>{String(index + 1).padStart(2, '0')}</span>}
       <span className="min-w-0 flex-1">
