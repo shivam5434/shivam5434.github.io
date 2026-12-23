@@ -10,6 +10,6 @@ export default function DetailPage({ page }: { page?: Page }) {
       <span aria-hidden="true">←</span> Back to home
     </Link>
     <h1 id="page-title" className="mb-6 text-[clamp(1.75rem,6vw,2.5rem)] leading-tight font-medium tracking-[-0.05em]">{page ? <SketchedUnderline>{pages[page].title}</SketchedUnderline> : 'Page not found'}</h1>
-    {page ? <SectionContent page={page} shelfHeading="h2" /> : <p className={muted}>This page doesn’t exist. Pick a section above or head back home.</p>}
+    {page ? <SectionContent page={page} /> : <p className={muted}>This page doesn’t exist. Pick a section above or head back home.</p>}
   </section>
 }

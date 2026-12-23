@@ -34,8 +34,8 @@ const books: Entry[] = [...syncedBooks]
 }))
 
 export const shelfGroups: { label: string; entries: Entry[] }[] = [
-  { label: 'Papers', entries: [] },
   { label: 'Books', entries: books },
+  { label: 'Papers', entries: [] },
 ]
 
 export const experience = [

@@ -1,32 +1,14 @@
-import { useId } from 'react'
-import { aboutParagraphs, email, experience, notes, projects, shelfGroups } from '@/content/portfolio'
+import { aboutParagraphs, email, experience, notes, projects } from '@/content/portfolio'
 import type { Page } from '@/routing/pages'
-import { usePortfolioActions, type PortfolioActions } from '@/routing/portfolioActions'
+import { usePortfolioActions } from '@/routing/portfolioActions'
 import Icon from '@/components/ui/Icon'
 import { mono, muted, rule, springPress } from '@/components/ui/classes'
 import EntryRow from './EntryRow'
-import BookCard from './BookCard'
+import Shelf from './Shelf'
 
 const pill = `inline-flex min-h-11 items-center gap-2 rounded-md px-3.5 text-sm ${springPress}`
 
-function Shelf({ heading: Heading, onOpen }: { heading: 'h2' | 'h3'; onOpen: PortfolioActions['openEntry'] }) {
-  const id = useId()
-  return <div className="space-y-7">
-    {shelfGroups.map(({ label, entries }) => {
-      const headingId = `${id}-${label.toLowerCase()}`
-      return <section key={label} aria-labelledby={headingId}>
-        <Heading id={headingId} className="mb-2 text-base font-medium tracking-tight">{label}</Heading>
-        {label === 'Books' ? <ul className="grid grid-cols-3 gap-3 sm:grid-cols-4">
-          {entries.map((item, index) => <BookCard key={`${item.title}-${index}`} item={item} onOpen={onOpen} />)}
-        </ul> : entries.length ? <ul className={`divide-y divide-line border-y ${rule}`}>
-          {entries.map(item => <EntryRow key={item.title} item={item} categoryOnly onOpen={onOpen} />)}
-        </ul> : <p className={`border-y ${rule} px-3.5 py-3.5 text-sm ${muted} sm:px-4`}>No papers listed yet.</p>}
-      </section>
-    })}
-  </div>
-}
-
-export default function SectionContent({ page, shelfHeading = 'h3' }: { page: Page; shelfHeading?: 'h2' | 'h3' }) {
+export default function SectionContent({ page }: { page: Page }) {
   const { openEntry, copyEmail, copyStatus } = usePortfolioActions()
   if (page === 'about') return <div className={`max-w-prose space-y-3 text-base leading-relaxed ${muted}`}>
     {aboutParagraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
@@ -43,7 +25,7 @@ export default function SectionContent({ page, shelfHeading = 'h3' }: { page: Pa
     </div>
     <p className={`mt-3 min-h-5 text-sm ${muted}`} role="status">{copyStatus}</p>
   </>
-  if (page === 'shelf') return <Shelf heading={shelfHeading} onOpen={openEntry} />
+  if (page === 'shelf') return <Shelf onOpen={openEntry} />
   const entries = page === 'projects' ? projects : notes
   return <ul className={page === 'projects' ? 'grid gap-2.5' : `divide-y divide-line border-y ${rule}`}>
     {entries.map((item, index) => <EntryRow key={item.title} item={item} index={page === 'projects' ? index : undefined} onOpen={openEntry} />)}
