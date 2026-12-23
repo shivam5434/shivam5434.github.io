@@ -1,4 +1,9 @@
+<<<<<<< HEAD
 export const homeBio = 'Backend Engineer, i love to study Operating System internals, Distributed systems, networking. This is where I share what I’m building, writing, and reading.'
+=======
+import type { Page } from '@/routing/pages'
+import syncedBooks from './books.json'
+>>>>>>> 8f83038 (Sync bookshelf from Obsidian)
 
 export const aboutParagraphs = [
   'I work at the intersection of design and code. I like understanding how a product works all the way through, from what happens when you click a button to how it feels when something goes wrong.',
@@ -18,11 +23,12 @@ export const notes = [
   { title: 'The little things are the thing', meta: 'DESIGN · 2 MIN READ', description: 'What empty states and error messages tell us about a product.', body: 'The most revealing parts of a product are the moments when it has nothing to show, or when something goes wrong. A good empty state tells you what belongs there. A good error tells you what happened and what you can do next.' },
 ]
 
-const books = [
-  { title: 'A Philosophy of Software Design', meta: 'JOHN OUSTERHOUT', description: 'On the accumulation of complexity.', body: 'A useful reminder to judge an abstraction by how much complexity it hides, not by how little code it contains.' },
-  { title: 'The Creative Act', meta: 'RICK RUBIN', description: 'On paying closer attention.', body: 'The parts I return to are about noticing: what gets your attention before you know why, and what changes when you make time to look again.' },
-  { title: 'Braiding Sweetgrass', meta: 'ROBIN WALL KIMMERER', description: 'On reciprocity and the living world.', body: 'Kimmerer brings botany and Indigenous knowledge into conversation, asking what it means to give back to the places that sustain us.' },
-]
+const books: Entry[] = syncedBooks.map(book => ({
+  title: book.title,
+  meta: book.authors.join(', ').toUpperCase(),
+  description: book.rating ? `Rated ${book.rating}/5` : 'In my library',
+  body: book.lists.length ? `Lists: ${book.lists.join(', ')}` : 'From my Obsidian bookshelf.',
+}))
 
 export const shelfGroups: { label: string; entries: Entry[] }[] = [
   { label: 'Papers', entries: [] },

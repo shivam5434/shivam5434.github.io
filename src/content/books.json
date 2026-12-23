@@ -1,0 +1,637 @@
+[
+  {
+    "title": "AI Engineering (for True Epub)",
+    "authors": [
+      "Chip Huyen"
+    ],
+    "cover": "/covers/AI%20Engineering_Building%20Applications%20with%20Foundation%20Models_Chip%20Huyen.jpg",
+    "pages": 991,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Algorithm Design by Jon Kleinberg, Eva Tardos",
+    "authors": [],
+    "cover": "/covers/Algorithm%20Design%20by%20Jon%20Kleinberg%2C%20Eva%20Tardos.jpg",
+    "pages": 864,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Algorithms Notes for Professionals",
+    "authors": [
+      "GoalKicker.com"
+    ],
+    "cover": "/covers/Algorithms_Notes.jpg",
+    "pages": 257,
+    "rating": null,
+    "lists": [
+      "cheatsheets"
+    ]
+  },
+  {
+    "title": "Bash Notes for Professionals",
+    "authors": [
+      "GoalKicker.com"
+    ],
+    "cover": "/covers/BashNotesForProfessionals.jpg",
+    "pages": 204,
+    "rating": null,
+    "lists": [
+      "cheatsheets"
+    ]
+  },
+  {
+    "title": "Brikman Y. Terraform. Up and Running. Writing...as Code 3ed 2022",
+    "authors": [],
+    "cover": "/covers/Brikman%20Y.%20Terraform.%20Up%20and%20Running.%20Writing...as%20Code%203ed%202022.jpg",
+    "pages": 680,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Build a large language models",
+    "authors": [],
+    "cover": "/covers/Build-a-large-language-models.jpg",
+    "pages": 299,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Building Microservices",
+    "authors": [
+      "Sam Newman"
+    ],
+    "cover": "/covers/Building.Microservices.jpg",
+    "pages": 280,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "C++ Notes for Professionals",
+    "authors": [
+      "GoalKicker.com"
+    ],
+    "cover": "/covers/CPlusPlusNotesForProfessionals.jpg",
+    "pages": 708,
+    "rating": null,
+    "lists": [
+      "cheatsheets"
+    ]
+  },
+  {
+    "title": "Computer Systems GE",
+    "authors": [
+      "Bryant, Randal; O’Hallaron, David;"
+    ],
+    "cover": "/covers/CSAPP.jpg",
+    "pages": 1122,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Jose R. Capablanca - Chess Fundamentals",
+    "authors": [
+      "Atomic_Punk"
+    ],
+    "cover": "/covers/Capablanca-ChessFundamentals.jpg",
+    "pages": 67,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Commentary on unix",
+    "authors": [],
+    "cover": "/covers/Commentary%20on%20unix.jpg",
+    "pages": 115,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Compilers: Principles, Techniques, and Tools",
+    "authors": [
+      "Alfred V. Aho",
+      "Monica S. Lam",
+      "Ravi Sethi",
+      "Jeffrey D. Ullman"
+    ],
+    "cover": "/covers/Compilers-Principles-Techniques-and-Tools-Pearson-Addison-Wesley-CSS-Book.jpg",
+    "pages": 1035,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Computer Networking A Top-Down Approach 6th Edition",
+    "authors": [],
+    "cover": "/covers/Computer_Networking_A_Top-Down_Approach_Ross.jpg",
+    "pages": 889,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Database Internals",
+    "authors": [
+      "Alex Petrov"
+    ],
+    "cover": "/covers/Database%20Internals.jpg",
+    "pages": 590,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Designing Data Intensive Applications",
+    "authors": [],
+    "cover": "/covers/Designing_Data_Intensive_Applications.jpg",
+    "pages": 613,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Designing Machine Learning Systems",
+    "authors": [
+      "Chip Huyen"
+    ],
+    "cover": "/covers/Designing_machine_learning_system.jpg",
+    "pages": 339,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Docker Deep Dive",
+    "authors": [
+      "Nigel Poulton"
+    ],
+    "cover": "/covers/Docker%20Deep%20Dive%20-%20Nigel%20Poulton.jpg",
+    "pages": 419,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Git Notes for Professionals",
+    "authors": [
+      "GoalKicker.com"
+    ],
+    "cover": "/covers/GitNotesForProfessionals.jpg",
+    "pages": 195,
+    "rating": null,
+    "lists": [
+      "cheatsheets"
+    ]
+  },
+  {
+    "title": "Hacking: The Art of Exploitation, 2nd Edition - Hacking - The Art of Exploitation, 2nd Edition by Jon Erickson.pdf",
+    "authors": [],
+    "cover": "/covers/Hacking_%20The%20Art%20of%20Exploitation%2C%202nd%20Edition%20-%20Hacking%20-%20The%20Art%20of%20Exploitation%2C%202nd%20Edition%20by%20Jon%20Erickson.jpg",
+    "pages": 622,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Hands-On Machine Learning with Scikit-Learn and PyTorch",
+    "authors": [
+      "Unknown"
+    ],
+    "cover": "/covers/Hands-on-machine-learning-with-scikit-learn-and-pytorch-concepts-tools-and-techniques-to-build-intelligent-systems-1st.jpg",
+    "pages": null,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "How Linux Works What Every Superuser Should Know",
+    "authors": [
+      "Yanrubin"
+    ],
+    "cover": "/covers/How-Linux-Works-What-Every-Superuser-Should-Know.jpg",
+    "pages": 338,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "ISLP website",
+    "authors": [],
+    "cover": "/covers/ISLP_website.jpg",
+    "pages": 613,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Driver.dvi",
+    "authors": [],
+    "cover": "/covers/ISLR_First_Printing.jpg",
+    "pages": 441,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Inference Engineering",
+    "authors": [
+      "Philip Kiely"
+    ],
+    "cover": "/covers/Inference%20Engineering.jpg",
+    "pages": 259,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Introduction to Machine Learning 2th Edition Ethem Alpaydın",
+    "authors": [],
+    "cover": "/covers/Introduction%20to%20Machine%20Learning-2th%20Edition-Ethem%20Alpayd%C4%B1n.jpg",
+    "pages": 579,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "JavaScript Notes for Professionals",
+    "authors": [
+      "GoalKicker.com"
+    ],
+    "cover": "/covers/JavaScriptNotesForProfessionals.jpg",
+    "pages": 490,
+    "rating": null,
+    "lists": [
+      "cheatsheets"
+    ]
+  },
+  {
+    "title": "Kubernetes: Up and Running, 3rd Edition",
+    "authors": [
+      "Brendan Burns & Joe Beda & Kelsey Hightower & Lachlan Evenson"
+    ],
+    "cover": "/covers/Kubernetes%20Up%20and%20Running%2C%203rd%20Edition.jpg",
+    "pages": 290,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Linux Notes for Professionals",
+    "authors": [
+      "GoalKicker.com"
+    ],
+    "cover": "/covers/LinuxNotesForProfessionals.jpg",
+    "pages": 65,
+    "rating": null,
+    "lists": [
+      "cheatsheets"
+    ]
+  },
+  {
+    "title": "ML Machine Learning A Probabilistic Perspective",
+    "authors": [],
+    "cover": "/covers/ML%20Machine%20Learning-A%20Probabilistic%20Perspective.jpg",
+    "pages": 1098,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Machine - Learning - Tom Mitchell.pdf",
+    "authors": [],
+    "cover": "/covers/MachineLearningTomMitchell.jpg",
+    "pages": 421,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "MongoDB Handbook",
+    "authors": [],
+    "cover": "/covers/MongoDB%20Handbook.jpg",
+    "pages": 14,
+    "rating": null,
+    "lists": [
+      "cheatsheets"
+    ]
+  },
+  {
+    "title": "MySQL Handbook",
+    "authors": [],
+    "cover": "/covers/MySQL%20Handbook.jpg",
+    "pages": 72,
+    "rating": null,
+    "lists": [
+      "cheatsheets"
+    ]
+  },
+  {
+    "title": "Graph Databases",
+    "authors": [
+      "Ian Robinson"
+    ],
+    "cover": "/covers/OReilly_Graph_Databases.jpg",
+    "pages": 238,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Object Oriented Analysis and Design with Applications 3rd ed",
+    "authors": [],
+    "cover": "/covers/Object%20Oriented%20Analysis%20and%20Design%20with%20Applications%203rd%20ed.jpg",
+    "pages": 717,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Operating Systems Three Easy Pieces",
+    "authors": [
+      "Remzi Arpaci"
+    ],
+    "cover": "/covers/Operating%20Systems%20-%20Three%20Easy%20Pieces.jpg",
+    "pages": 675,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "ProgrammingGroundUp 1 0 booksize",
+    "authors": [],
+    "cover": "/covers/ProgrammingGroundUp-1-0-booksize.jpg",
+    "pages": 326,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Rust Atomics and Locks",
+    "authors": [
+      "Mara Bos"
+    ],
+    "cover": "/covers/Rust_Atomics_And_Locks_-_Mara_Bos.jpg",
+    "pages": 252,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Writing a C Compiler",
+    "authors": [
+      "Nora Sandler"
+    ],
+    "cover": "/covers/Sandler%20Nora%20-%20Writing%20a%20C%20Compiler%20-%202024.jpg",
+    "pages": 904,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Site Reliability Engineering",
+    "authors": [
+      "Betsy Beyer",
+      "Chris Jones",
+      "Jennifer Petoff",
+      "and Niall Richard Murphy"
+    ],
+    "cover": "/covers/Site%20Reliability%20Engineering_%20How%20Google%20Runs%20Production%20Systems%20(%20PDFDrive%20).jpg",
+    "pages": 550,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "System Design Interview – An insider's guide, Second Edition: Step by Step Guide, Tips and 15 System Design Interview Questions with Detailed Solutions",
+    "authors": [
+      "Alex Xu"
+    ],
+    "cover": "/covers/System%20Design%20Interview%20by%20Alex%20Xu.jpg",
+    "pages": 269,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "ebook - The C Programming Language Ritchie & kernighan -.doc",
+    "authors": [],
+    "cover": "/covers/The%20C%20Programming%20Language%20(Kernighan%20Ritchie).jpg",
+    "pages": 217,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "The Go Programming Language",
+    "authors": [
+      "Alan A. A. Donovan"
+    ],
+    "cover": "/covers/The%20Go%20Programming%20Language%20-%20Donovan%2C%20Alan%20A.%20A.%20_%20Kernigha_6127.jpg",
+    "pages": 400,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "The Linux Command Line, 7th Internet Edition - TLCL-25.12.pdf",
+    "authors": [],
+    "cover": "/covers/The%20Linux%20Command%20Line%2C%207th%20Internet%20Edition%20-%20TLCL-25.12.jpg",
+    "pages": 597,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "The Linux Programming Interface",
+    "authors": [],
+    "cover": "/covers/The%20Linux%20Programming%20Interface.jpg",
+    "pages": 1556,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "The Rust Programming Language",
+    "authors": [
+      "Klabnik",
+      "Steve",
+      "Nichols",
+      "Carol"
+    ],
+    "cover": "/covers/The.Rust.Programming.Language..jpg",
+    "pages": 554,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "TheHundred pageMachineLearning",
+    "authors": [],
+    "cover": "/covers/TheHundred-pageMachineLearning.jpg",
+    "pages": 152,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "The Phoenix Project",
+    "authors": [],
+    "cover": "/covers/The_Phoenix_Project.jpg",
+    "pages": 385,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Understanding and Using C Pointers",
+    "authors": [
+      "Richard Reese"
+    ],
+    "cover": "/covers/Understanding%20and%20Using%20C%20Pointers-O'Reilly%20Media%20(2013).jpg",
+    "pages": 226,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Introduction to Algorithms, Third Edition",
+    "authors": [
+      "Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, Clifford Stein"
+    ],
+    "cover": "/covers/clrs.jpg",
+    "pages": 1313,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "computer networks class 12",
+    "authors": [],
+    "cover": "/covers/computer-networks-class-12.jpg",
+    "pages": 22,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "ham_",
+    "authors": [
+      "John Rogosich (Techsetters) 114 2000 Jul 12 13:05:01"
+    ],
+    "cover": "/covers/computer-organization-and-embedded-systems-.jpg",
+    "pages": 624,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "cs229 lecture notes",
+    "authors": [],
+    "cover": "/covers/cs229_lecture_notes.jpg",
+    "pages": 227,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Database System Concepts, Seventh Edition",
+    "authors": [
+      "Abraham Silberschatz, Henry F. Korth & S. Sudarshan"
+    ],
+    "cover": "/covers/database-system-concepts.jpg",
+    "pages": 1373,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "docker cheatsheet",
+    "authors": [],
+    "cover": "/covers/docker_cheatsheet.jpg",
+    "pages": 1,
+    "rating": null,
+    "lists": [
+      "cheatsheets"
+    ]
+  },
+  {
+    "title": "Everything You Need to Ace Computer Science and Coding in One Big Fat Notebook",
+    "authors": [
+      "Workman Publishing"
+    ],
+    "cover": "/covers/everything-you-need-to-ace-computer-science.jpg",
+    "pages": 577,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Learning eBPF",
+    "authors": [
+      "Liz Rice"
+    ],
+    "cover": "/covers/learning-ebpf-programming-the-linux-kernel-for-enhanced-observability-networking-and-security-9781098135126.jpg",
+    "pages": 282,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "matrixcookbook",
+    "authors": [],
+    "cover": "/covers/matrixcookbook.jpg",
+    "pages": 72,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Mathematics for Machine Learning",
+    "authors": [
+      "Marc Peter Deisenroth",
+      "A. Aldo Faisal",
+      "Cheng Soon Ong"
+    ],
+    "cover": "/covers/mml-book.jpg",
+    "pages": 417,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "murphy part 1",
+    "authors": [],
+    "cover": "/covers/murphy_part_1.jpg",
+    "pages": 860,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "murphy part 2",
+    "authors": [],
+    "cover": "/covers/murphy_part_2.jpg",
+    "pages": 1370,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Operating System Concepts",
+    "authors": [
+      "Abraham Silberschatz, Peter Baer Galvin and Greg Gagne"
+    ],
+    "cover": "/covers/operating-system-concepts-10th.jpg",
+    "pages": 1278,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "pdfcoffee.com artificial intelligence patrick henry winstonpdf 5 pdf free",
+    "authors": [],
+    "cover": "/covers/pdfcoffee.com_artificial-intelligence-patrick-henry-winstonpdf-5-pdf-free.jpg",
+    "pages": 640,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "UNIX and Linux System Administration Handbook, 4th Edition",
+    "authors": [
+      "Evi Nemeth, Garth Snyder, Trent R. Hein, Ben Whaley"
+    ],
+    "cover": "/covers/ulsah.jpg",
+    "pages": 1340,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "webrtc for the curious",
+    "authors": [
+      "https://github.com/webrtc-for-the-curious/webrtc-for-the-curious"
+    ],
+    "cover": "/covers/webrtc-for-the-curious.jpg",
+    "pages": 102,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "xv6: a simple, Unix-like teaching operating system",
+    "authors": [
+      "Russ Cox",
+      "Frans Kaashoek",
+      "Robert Morris"
+    ],
+    "cover": "/covers/xv6-book-riscv-rev5.jpg",
+    "pages": 116,
+    "rating": null,
+    "lists": []
+  },
+  {
+    "title": "Scope and Closures",
+    "authors": [
+      "Kyle Simpson"
+    ],
+    "cover": "/covers/you-dont-know-js-scope-closures.jpg",
+    "pages": 98,
+    "rating": null,
+    "lists": []
+  }
+]
