@@ -11,7 +11,7 @@ export const bio = 'Backend Engineer, i love to study Operating System internals
 export type Entry = { title: string; meta: string; description: string; body: string }
 
 export const projects = [
-  { title: 'Signal Room', meta: 'DEVELOPER TOOLS', description: 'A calmer way to understand what your systems are doing.', body: 'Signal Room is a concept for an observability workspace that puts the most useful clues first. The prototype explores how a timeline, service map, and incident notes can help someone pick up an investigation without losing context.' },
+  { title: 'From First Principles', meta: 'DEVELOPER TOOLS', description: 'A calmer way to understand what your systems are doing.', body: 'Signal Room is a concept for an observability workspace that puts the most useful clues first. The prototype explores how a timeline, service map, and incident notes can help someone pick up an investigation without losing context.' },
   { title: 'Commonplace', meta: 'PERSONAL KNOWLEDGE', description: 'A small digital home for the ideas worth keeping.', body: 'Commonplace is a notebook concept for saving passages, making connections, and revisiting ideas. Instead of asking you to organize everything up front, it lets patterns emerge as you write.' },
 ]
 
@@ -33,8 +33,8 @@ export const shelfGroups: { label: string; entries: Entry[] }[] = [
 ]
 
 export const experience = [
-  { role: 'Independent designer & developer', place: 'Independent', date: '2023 — PRESENT', text: 'Building web products and prototypes, from the first sketch to the final details.' },
-  { role: 'Product engineer', place: 'Studio North', date: '2020 — 2023', text: 'Worked with a small product team on design systems, interfaces, and internal tools.' },
+  { role: 'I am still a college student you can hire me, pleaseeeeeeee!' },
+  // { role: 'Product engineer', place: 'Studio North', date: '2020 — 2023', text: 'Worked with a small product team on design systems, interfaces, and internal tools.' },
 ]
 
 export const email = 'amshivam9812@gmail.com'
