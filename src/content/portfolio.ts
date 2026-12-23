@@ -22,7 +22,7 @@ export const notes = [
 ]
 
 // Books in progress come first
-const books: Entry[] = [...syncedBooks]
+export const books: Entry[] = [...syncedBooks]
   .sort((a, b) => ((b as { progress?: number }).progress ?? -1) - ((a as { progress?: number }).progress ?? -1))
   .map(book => ({
   cover: book.cover,

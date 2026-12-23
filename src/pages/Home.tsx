@@ -2,6 +2,7 @@ import { homeBio } from '@/content/portfolio'
 import { homeSections, pages } from '@/routing/pages'
 import SectionContent from '@/components/portfolio/SectionContent'
 import SectionTitle, { SketchedUnderline } from '@/components/portfolio/SectionHeading'
+import ShelfPreview from '@/components/portfolio/ShelfPreview'
 import { handwritten, muted, rule } from '@/components/ui/classes'
 
 const section = `border-b ${rule} py-9 sm:py-11`
@@ -23,7 +24,7 @@ export default function Home() {
     </section>
     {homeSections.map((page, index) => <section key={page} id={page} className={page === 'connect' ? 'py-12 sm:py-16' : section}>
       <SectionTitle number={String(index + 1).padStart(2, '0')} label={page === 'shelf' ? 'Shelf / My reads' : pages[page].label} page={page} />
-      <SectionContent page={page} />
+      {page === 'shelf' ? <ShelfPreview /> : <SectionContent page={page} />}
     </section>)}
   </>
 }
