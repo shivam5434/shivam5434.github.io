@@ -33,7 +33,7 @@ export const shelfGroups: { label: string; entries: Entry[] }[] = [
 ]
 
 export const experience = [
-  { role: 'I am still a college student you can hire me, pleaseeeeeeee!' },
+  { role: 'I am still a college student you can hire me, pleaseeeeeeee!', place: '', date: '', text: '', },
   // { role: 'Product engineer', place: 'Studio North', date: '2020 — 2023', text: 'Worked with a small product team on design systems, interfaces, and internal tools.' },
 ]
 
