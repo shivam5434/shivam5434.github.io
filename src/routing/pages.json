@@ -1,0 +1,8 @@
+{
+  "about": { "label": "About", "title": "About me" },
+  "work": { "label": "Work", "title": "Where I’ve worked" },
+  "projects": { "label": "Projects", "title": "Selected projects" },
+  "writing": { "label": "Writing", "title": "Notes from the desk" },
+  "shelf": { "label": "Shelf", "title": "From the bookshelf" },
+  "connect": { "label": "Connect", "title": "Let’s talk." }
+}
