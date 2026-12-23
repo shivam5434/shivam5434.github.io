@@ -5,6 +5,7 @@ import Icon from '@/components/ui/Icon'
 import { mono, muted, rule, springPress } from '@/components/ui/classes'
 import EntryRow from './EntryRow'
 import Shelf from './Shelf'
+import sync from '@/content/sync.json'
 
 const pill = `inline-flex min-h-11 items-center gap-2 rounded-md px-3.5 text-sm ${springPress}`
 
@@ -25,7 +26,15 @@ export default function SectionContent({ page }: { page: Page }) {
     </div>
     <p className={`mt-3 min-h-5 text-sm ${muted}`} role="status">{copyStatus}</p>
   </>
-  if (page === 'shelf') return <Shelf onOpen={openEntry} />
+  if (page === 'shelf') return <>
+  <p className={`mb-5 text-sm ${muted}`}>
+    Last synced from Obsidian on{' '}
+    <time dateTime={sync.syncedAt}>
+      {new Date(sync.syncedAt).toLocaleString('en-IN', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'Asia/Kolkata' })} IST
+    </time>
+  </p>
+  <Shelf onOpen={openEntry} />
+</>
   const entries = page === 'projects' ? projects : notes
   return <ul className={page === 'projects' ? 'grid gap-2.5' : `divide-y divide-line border-y ${rule}`}>
     {entries.map((item, index) => <EntryRow key={item.title} item={item} index={page === 'projects' ? index : undefined} onOpen={openEntry} />)}

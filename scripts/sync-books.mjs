@@ -57,3 +57,4 @@ const books = fs.readdirSync(booksDir)
 
 fs.writeFileSync('src/content/books.json', JSON.stringify(books, null, 2))
 console.log(`Synced ${books.length} books`)
+fs.writeFileSync('src/content/sync.json', JSON.stringify({ syncedAt: new Date().toISOString() }))
