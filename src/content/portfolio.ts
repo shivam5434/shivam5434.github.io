@@ -8,7 +8,7 @@ export const aboutParagraphs = [
   'Away from the screen, I collect book recommendations, take long walks, and keep a notebook for ideas that don’t have a home yet.',
 ]
 
-export type Entry = { title: string; meta: string; description: string; body: string }
+export type Entry = { title: string; meta: string; description: string; body: string; cover?: string; progress?: number | null }
 
 export const projects = [
   { title: 'From First Principles', meta: 'DEVELOPER TOOLS', description: 'A calmer way to understand what your systems are doing.', body: 'Signal Room is a concept for an observability workspace that puts the most useful clues first. The prototype explores how a timeline, service map, and incident notes can help someone pick up an investigation without losing context.' },
@@ -21,7 +21,12 @@ export const notes = [
   { title: 'The little things are the thing', meta: 'DESIGN · 2 MIN READ', description: 'What empty states and error messages tell us about a product.', body: 'The most revealing parts of a product are the moments when it has nothing to show, or when something goes wrong. A good empty state tells you what belongs there. A good error tells you what happened and what you can do next.' },
 ]
 
-const books: Entry[] = syncedBooks.map(book => ({
+// Books in progress come first
+const books: Entry[] = [...syncedBooks]
+  .sort((a, b) => ((b as { progress?: number }).progress ?? -1) - ((a as { progress?: number }).progress ?? -1))
+  .map(book => ({
+  cover: book.cover,
+  progress: (book as { progress?: number | null }).progress,
   title: book.title,
   meta: book.authors.join(', ').toUpperCase(),
   description: book.rating ? `Rated ${book.rating}/5` : 'In my library',

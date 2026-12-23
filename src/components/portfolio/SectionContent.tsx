@@ -5,6 +5,7 @@ import { usePortfolioActions, type PortfolioActions } from '@/routing/portfolioA
 import Icon from '@/components/ui/Icon'
 import { mono, muted, rule, springPress } from '@/components/ui/classes'
 import EntryRow from './EntryRow'
+import BookCard from './BookCard'
 
 const pill = `inline-flex min-h-11 items-center gap-2 rounded-md px-3.5 text-sm ${springPress}`
 
@@ -15,7 +16,9 @@ function Shelf({ heading: Heading, onOpen }: { heading: 'h2' | 'h3'; onOpen: Por
       const headingId = `${id}-${label.toLowerCase()}`
       return <section key={label} aria-labelledby={headingId}>
         <Heading id={headingId} className="mb-2 text-base font-medium tracking-tight">{label}</Heading>
-        {entries.length ? <ul className={`divide-y divide-line border-y ${rule}`}>
+        {label === 'Books' ? <ul className="grid grid-cols-3 gap-3 sm:grid-cols-4">
+          {entries.map((item, index) => <BookCard key={`${item.title}-${index}`} item={item} onOpen={onOpen} />)}
+        </ul> : entries.length ? <ul className={`divide-y divide-line border-y ${rule}`}>
           {entries.map(item => <EntryRow key={item.title} item={item} categoryOnly onOpen={onOpen} />)}
         </ul> : <p className={`border-y ${rule} px-3.5 py-3.5 text-sm ${muted} sm:px-4`}>No papers listed yet.</p>}
       </section>
