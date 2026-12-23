@@ -1,9 +1,7 @@
-<<<<<<< HEAD
-export const homeBio = 'Backend Engineer, i love to study Operating System internals, Distributed systems, networking. This is where I share what I’m building, writing, and reading.'
-=======
 import type { Page } from '@/routing/pages'
 import syncedBooks from './books.json'
->>>>>>> 8f83038 (Sync bookshelf from Obsidian)
+
+export const homeBio = 'Backend Engineer, i love to study Operating System internals, Distributed systems, networking. This is where I share what I’m building, writing, and reading.'
 
 export const aboutParagraphs = [
   'I work at the intersection of design and code. I like understanding how a product works all the way through, from what happens when you click a button to how it feels when something goes wrong.',
