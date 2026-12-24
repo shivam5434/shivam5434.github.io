@@ -20,32 +20,6 @@
     "progress": null
   },
   {
-    "title": "Algorithms Notes for Professionals",
-    "authors": [
-      "GoalKicker.com"
-    ],
-    "cover": "/covers/Algorithms_Notes.jpg",
-    "pages": 257,
-    "rating": null,
-    "lists": [
-      "cheatsheets"
-    ],
-    "progress": null
-  },
-  {
-    "title": "Bash Notes for Professionals",
-    "authors": [
-      "GoalKicker.com"
-    ],
-    "cover": "/covers/BashNotesForProfessionals.jpg",
-    "pages": 204,
-    "rating": null,
-    "lists": [
-      "cheatsheets"
-    ],
-    "progress": null
-  },
-  {
     "title": "Brikman Y. Terraform. Up and Running. Writing...as Code 3ed 2022",
     "authors": [],
     "cover": "/covers/Brikman%20Y.%20Terraform.%20Up%20and%20Running.%20Writing...as%20Code%203ed%202022.jpg",
@@ -73,19 +47,6 @@
     "rating": null,
     "lists": [],
     "progress": 0
-  },
-  {
-    "title": "C++ Notes for Professionals",
-    "authors": [
-      "GoalKicker.com"
-    ],
-    "cover": "/covers/CPlusPlusNotesForProfessionals.jpg",
-    "pages": 708,
-    "rating": null,
-    "lists": [
-      "cheatsheets"
-    ],
-    "progress": null
   },
   {
     "title": "Computer Systems GE",
@@ -184,19 +145,6 @@
     "progress": null
   },
   {
-    "title": "Git Notes for Professionals",
-    "authors": [
-      "GoalKicker.com"
-    ],
-    "cover": "/covers/GitNotesForProfessionals.jpg",
-    "pages": 195,
-    "rating": null,
-    "lists": [
-      "cheatsheets"
-    ],
-    "progress": null
-  },
-  {
     "title": "Hacking: The Art of Exploitation, 2nd Edition - Hacking - The Art of Exploitation, 2nd Edition by Jon Erickson.pdf",
     "authors": [],
     "cover": "/covers/Hacking_%20The%20Art%20of%20Exploitation,%202nd%20Edition%20-%20Hacking%20-%20The%20Art%20of%20Exploitation,%202nd%20Edition%20by%20Jon%20Erickson.jpg",
@@ -266,19 +214,6 @@
     "progress": null
   },
   {
-    "title": "JavaScript Notes for Professionals",
-    "authors": [
-      "GoalKicker.com"
-    ],
-    "cover": "/covers/JavaScriptNotesForProfessionals.jpg",
-    "pages": 490,
-    "rating": null,
-    "lists": [
-      "cheatsheets"
-    ],
-    "progress": null
-  },
-  {
     "title": "Kubernetes: Up and Running, 3rd Edition",
     "authors": [
       "Brendan Burns & Joe Beda & Kelsey Hightower & Lachlan Evenson"
@@ -287,19 +222,6 @@
     "pages": 290,
     "rating": null,
     "lists": [],
-    "progress": null
-  },
-  {
-    "title": "Linux Notes for Professionals",
-    "authors": [
-      "GoalKicker.com"
-    ],
-    "cover": "/covers/LinuxNotesForProfessionals.jpg",
-    "pages": 65,
-    "rating": null,
-    "lists": [
-      "cheatsheets"
-    ],
     "progress": null
   },
   {
@@ -318,28 +240,6 @@
     "pages": 421,
     "rating": null,
     "lists": [],
-    "progress": null
-  },
-  {
-    "title": "MongoDB Handbook",
-    "authors": [],
-    "cover": "/covers/MongoDB%20Handbook.jpg",
-    "pages": 14,
-    "rating": null,
-    "lists": [
-      "cheatsheets"
-    ],
-    "progress": null
-  },
-  {
-    "title": "MySQL Handbook",
-    "authors": [],
-    "cover": "/covers/MySQL%20Handbook.jpg",
-    "pages": 72,
-    "rating": null,
-    "lists": [
-      "cheatsheets"
-    ],
     "progress": null
   },
   {
@@ -522,15 +422,6 @@
     "progress": null
   },
   {
-    "title": "computer networks class 12",
-    "authors": [],
-    "cover": "/covers/computer-networks-class-12.jpg",
-    "pages": 22,
-    "rating": null,
-    "lists": [],
-    "progress": null
-  },
-  {
     "title": "ham_",
     "authors": [
       "John Rogosich (Techsetters) 114 2000 Jul 12 13:05:01"
@@ -559,17 +450,6 @@
     "pages": 1373,
     "rating": null,
     "lists": [],
-    "progress": null
-  },
-  {
-    "title": "docker cheatsheet",
-    "authors": [],
-    "cover": "/covers/docker_cheatsheet.jpg",
-    "pages": 1,
-    "rating": null,
-    "lists": [
-      "cheatsheets"
-    ],
     "progress": null
   },
   {
