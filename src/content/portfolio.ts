@@ -45,3 +45,9 @@ export const experience = [
 ]
 
 export const email = 'amshivam9812@gmail.com'
+
+export const socialProfiles = [
+  { name: 'GitHub', href: 'https://github.com/shivam5434' },
+  // { name: 'X', href: 'https://x.com/overfitmaxxing' },
+  { name: 'LinkedIn', href: 'https://www.linkedin.com/in/shivamkumar5434/' },
+] as const
