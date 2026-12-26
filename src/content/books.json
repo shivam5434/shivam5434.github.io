@@ -11,6 +11,28 @@
     "progress": null
   },
   {
+    "title": "Acing the CCNA Exam: Volume 2 Advanced Networking and Security (for Raymond Rhine)",
+    "authors": [
+      "Jeremy McDowell"
+    ],
+    "cover": "/covers/Acing_the_CCNA_Exam_Volume_2_-_Jeremy_McDowell.jpg",
+    "pages": 572,
+    "rating": null,
+    "lists": [],
+    "progress": null
+  },
+  {
+    "title": "Acing the CCNA Exam: Volume 1 Fundamentals and Protocols (for True Epub)",
+    "authors": [
+      "Jeremy McDowell"
+    ],
+    "cover": "/covers/Acing_the_CCNA_Exam_vol-1-_Jeremy_McDowell.jpg",
+    "pages": 1407,
+    "rating": null,
+    "lists": [],
+    "progress": null
+  },
+  {
     "title": "Algorithm Design by Jon Kleinberg, Eva Tardos",
     "authors": [],
     "cover": "/covers/Algorithm%20Design%20by%20Jon%20Kleinberg,%20Eva%20Tardos.jpg",
@@ -271,7 +293,7 @@
     "pages": 675,
     "rating": null,
     "lists": [],
-    "progress": 17
+    "progress": 21
   },
   {
     "title": "ProgrammingGroundUp 1 0 booksize",
